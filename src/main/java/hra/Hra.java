@@ -4,7 +4,7 @@ public class Hra implements zpravuj {
 
 
     public static String Uvitani() {
-        return "Noc zahalila starobylý klášter do temnoty. " +
+        return "Poledne zahalila starobylý klášter do temnoty. " +
                 "Vítr proniká úzkými okny a v chodbách se ozývají podivné zvuky. " +
                 "Něco se probudilo pod kamennými zdmi.\n\n" +
                 "Prasknutí dávné pečeti narušilo hranici mezi světem živých a mrtvých. " +
