@@ -1,4 +1,4 @@
-public enum Faze {
+public enum Faze {;
 
     public enum FazeHry{
         ZACATEK,
