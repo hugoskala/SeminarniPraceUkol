@@ -1,3 +1,5 @@
+package hra;
+
 public interface zpravuj {
     String zpracujPrikaz(String radek);
 

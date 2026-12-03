@@ -1,3 +1,5 @@
+package hra;
+
 public enum Faze {;
 
     public enum FazeHry{

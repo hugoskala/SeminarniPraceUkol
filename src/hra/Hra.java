@@ -1,3 +1,5 @@
+package hra;
+
 public class Hra implements zpravuj {
 
 

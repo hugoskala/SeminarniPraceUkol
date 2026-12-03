@@ -1,3 +1,5 @@
+package hra;
+
 import java.util.Scanner;
 
 public class Main {
