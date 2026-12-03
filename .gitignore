@@ -2,5 +2,8 @@
 out/
 *.class
 
+### Maven ###
+target/
+
 ### Mac OS ###
 .DS_Store
